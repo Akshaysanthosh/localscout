@@ -1,0 +1,29 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: macos-latest  # the command sandbox is macOS-only, and MLX needs Apple silicon
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: python -m venv .venv && .venv/bin/pip install -r requirements.txt
+      - name: Test
+        run: .venv/bin/python -m pytest -v tests
+      - name: Recompute the published numbers
+        run: |
+          .venv/bin/python -m phase0.report main
+          .venv/bin/python -m phase0.accuracy main
+          .venv/bin/python -m phase0.breakdown main
+      - name: Check the charts match the results
+        run: .venv/bin/python -m phase0.charts main && git diff --exit-code assets

@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+target/
+.build/
+models/
+runs/
+*.safetensors
+*.jsonl
+.env
+.pytest_cache/

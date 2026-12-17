@@ -1,0 +1,9 @@
+# Versions used for the published results (Python 3.12, Apple silicon)
+jinja2==3.1.6
+mlx==0.32.5
+mlx-lm==0.32.2
+numpy==2.5.5
+pyarrow==26.0.1
+pytest==9.2.0
+ripgrep==15.1.0
+transformers==5.27.1

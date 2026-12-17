@@ -1,0 +1,1194 @@
+{
+ "1.7b": {
+  "sphinx-doc__sphinx-7757": {
+   "files": [
+    "sphinx/pycode/ast.py"
+   ],
+   "entities": [
+    "sphinx/pycode/ast.py:_UnparseVisitor.visit_arguments"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    3522,
+    3816,
+    5645,
+    7474
+   ]
+  },
+  "sphinx-doc__sphinx-11510": {
+   "files": [
+    "sphinx/events.py"
+   ],
+   "entities": [
+    "sphinx/events.py:EventManager.connect"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    4821,
+    5063,
+    6116,
+    10251
+   ]
+  },
+  "sympy__sympy-24213": {
+   "files": [
+    "sympy/physics/units/unitsystem.py"
+   ],
+   "entities": [
+    "sympy/physics/units/unitsystem.py:UnitSystem._collect_factor_and_dimension"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    3584,
+    4324,
+    6036,
+    7992
+   ]
+  },
+  "pydata__xarray-4075": {
+   "files": [
+    "xarray/core/weighted.py"
+   ],
+   "entities": [
+    "xarray/core/weighted.py:DataArrayWeighted._sum_of_weights"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    4051,
+    5397,
+    7477,
+    11531
+   ]
+  },
+  "matplotlib__matplotlib-24149": {
+   "files": [
+    "lib/matplotlib/cbook/__init__.py"
+   ],
+   "entities": [
+    "lib/matplotlib/cbook/__init__.py:_safe_first_finite"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    4252,
+    4666,
+    8662,
+    14586
+   ]
+  },
+  "sphinx-doc__sphinx-10323": {
+   "files": [
+    "sphinx/directives/code.py"
+   ],
+   "entities": [
+    "sphinx/directives/code.py:LiteralIncludeReader.prepend_filter"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    4091,
+    4411,
+    8347,
+    12283
+   ]
+  },
+  "sphinx-doc__sphinx-9367": {
+   "files": [
+    "sphinx/pycode/ast.py"
+   ],
+   "entities": [
+    "sphinx/pycode/ast.py:_UnparseVisitor.visit_Tuple"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    3461,
+    6229,
+    8420,
+    12549
+   ]
+  },
+  "django__django-13513": {
+   "files": [
+    "django/views/debug.py"
+   ],
+   "entities": [
+    "django/views/debug.py:View.get"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    3608,
+    3786,
+    8113,
+    10349
+   ]
+  },
+  "scikit-learn__scikit-learn-14710": {
+   "files": [
+    "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py"
+   ],
+   "entities": [
+    "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py:BaseHistGradientBoosting._check_early_stopping_scorer"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    5067,
+    6183,
+    12668,
+    20215
+   ]
+  },
+  "matplotlib__matplotlib-25122": {
+   "files": [
+    "lib/matplotlib/mlab.py"
+   ],
+   "entities": [
+    "lib/matplotlib/mlab.py:_spectral_helper"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    3627,
+    4059,
+    10819,
+    16054
+   ]
+  },
+  "pytest-dev__pytest-6197": {
+   "files": [
+    "src/_pytest/python.py"
+   ],
+   "entities": [
+    "src/_pytest/python.py:pytest_collect_file"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    4224,
+    9498,
+    16003,
+    21429
+   ]
+  },
+  "django__django-12774": {
+   "files": [
+    "django/db/models/query.py"
+   ],
+   "entities": [
+    "django/db/models/query.py:QuerySet.in_bulk"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    3584,
+    4370,
+    8604,
+    12838
+   ]
+  },
+  "scikit-learn__scikit-learn-9288": {
+   "files": [
+    "sklearn/cluster/k_means_.py"
+   ],
+   "entities": [
+    "sklearn/cluster/k_means_.py:KMeans.fit"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    4367,
+    8709,
+    15631,
+    22553
+   ]
+  },
+  "scikit-learn__scikit-learn-10297": {
+   "files": [
+    "sklearn/linear_model/ridge.py"
+   ],
+   "entities": [
+    "sklearn/linear_model/ridge.py:RidgeClassifierCV.__init__"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    3726,
+    4114,
+    8833,
+    10186
+   ]
+  },
+  "django__django-13837": {
+   "files": [],
+   "entities": [],
+   "turns": 4,
+   "prompt_tokens": [
+    3667,
+    3882,
+    7911,
+    11689
+   ]
+  },
+  "sympy__sympy-17318": {
+   "files": [
+    "sympy/simplify/sqrtdenest.py"
+   ],
+   "entities": [
+    "sympy/simplify/sqrtdenest.py:_sqrtdenest0"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    4220,
+    7075,
+    12065,
+    16311
+   ]
+  },
+  "sympy__sympy-21930": {
+   "files": [
+    "sympy/physics/secondquant.py"
+   ],
+   "entities": [
+    "sympy/physics/secondquant.py:AntiSymmetricTensor._latex"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    3505,
+    5920,
+    12457,
+    18994
+   ]
+  },
+  "django__django-14855": {
+   "files": [
+    "django/contrib/admin/helpers.py"
+   ],
+   "entities": [
+    "django/contrib/admin/helpers.py:AdminReadonlyField.get_admin_url"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    3508,
+    3784,
+    7368,
+    8621
+   ]
+  },
+  "astropy__astropy-14182": {
+   "files": [
+    "astropy/io/ascii/rst.py"
+   ],
+   "entities": [
+    "astropy/io/ascii/rst.py:RST.write"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    3835,
+    6935,
+    7476,
+    10995
+   ]
+  },
+  "sympy__sympy-18189": {
+   "files": [
+    "sympy/solvers/diophantine.py"
+   ],
+   "entities": [
+    "sympy/solvers/diophantine.py:diophantine"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    3632,
+    7444,
+    16090,
+    24736
+   ]
+  },
+  "astropy__astropy-13033": {
+   "files": [
+    "astropy/timeseries/io/kepler.py"
+   ],
+   "entities": [
+    "astropy/timeseries/io/kepler.py:kepler_fits_reader"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    4012,
+    7628,
+    8403,
+    9364
+   ]
+  },
+  "pylint-dev__pylint-7277": {
+   "files": [],
+   "entities": [],
+   "turns": 4,
+   "prompt_tokens": [
+    3603,
+    12478,
+    13447,
+    15531
+   ]
+  },
+  "pytest-dev__pytest-10051": {
+   "files": [
+    "src/_pytest/logging.py"
+   ],
+   "entities": [
+    "src/_pytest/logging.py:LogCaptureHandler.reset"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    3767,
+    5884,
+    12274,
+    18664
+   ]
+  },
+  "scikit-learn__scikit-learn-15100": {
+   "files": [
+    "sklearn/feature_extraction/text.py"
+   ],
+   "entities": [
+    "sklearn/feature_extraction/text.py:strip_accents_unicode"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    3944,
+    4216,
+    7952,
+    11688
+   ]
+  },
+  "pytest-dev__pytest-8399": {
+   "files": [
+    "src/_pytest/unittest.py"
+   ],
+   "entities": [
+    "src/_pytest/unittest.py:_make_xunit_fixture"
+   ],
+   "turns": 5,
+   "prompt_tokens": [
+    3552,
+    7309,
+    10421,
+    14988,
+    18100
+   ]
+  }
+ },
+ "4b": {
+  "sphinx-doc__sphinx-11510": {
+   "files": [
+    "sphinx/io.py"
+   ],
+   "entities": [
+    "sphinx/io.py:SphinxStandaloneReader.read"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    4817,
+    5718,
+    12936,
+    13216
+   ]
+  },
+  "sphinx-doc__sphinx-7757": {
+   "files": [
+    "sphinx/domains/python.py"
+   ],
+   "entities": [
+    "sphinx/domains/python.py:PyFunction._parse_arglist"
+   ],
+   "turns": 8,
+   "prompt_tokens": [
+    3520,
+    4012,
+    4403,
+    4663,
+    4868,
+    11589,
+    15217,
+    15358
+   ]
+  },
+  "sympy__sympy-24213": {
+   "files": [
+    "sympy/physics/units/unitsystem.py"
+   ],
+   "entities": [
+    "sympy/physics/units/unitsystem.py:UnitSystem._collect_factor_and_dimension"
+   ],
+   "turns": 5,
+   "prompt_tokens": [
+    3576,
+    4097,
+    7749,
+    8748,
+    9404
+   ]
+  },
+  "pydata__xarray-4075": {
+   "files": [
+    "xarray/core/weighted.py"
+   ],
+   "entities": [
+    "xarray/core/weighted.py:Weighted._sum_of_weights"
+   ],
+   "turns": 5,
+   "prompt_tokens": [
+    4047,
+    4573,
+    14296,
+    14547,
+    14824
+   ]
+  },
+  "matplotlib__matplotlib-24149": {
+   "files": [
+    "lib/matplotlib/cbook/__init__.py",
+    "lib/matplotlib/axes/_axes.py"
+   ],
+   "entities": [
+    "lib/matplotlib/axes/_axes.py:Axes._convert_dx",
+    "lib/matplotlib/cbook/__init__.py:_safe_first_finite"
+   ],
+   "turns": 5,
+   "prompt_tokens": [
+    4246,
+    11263,
+    22390,
+    22899,
+    23734
+   ]
+  },
+  "sphinx-doc__sphinx-10323": {
+   "files": [
+    "sphinx/directives/code.py"
+   ],
+   "entities": [
+    "sphinx/directives/code.py:LiteralIncludeReader.append_filter",
+    "sphinx/directives/code.py:LiteralIncludeReader.prepend_filter"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    4087,
+    4584,
+    8954,
+    9322
+   ]
+  },
+  "django__django-13513": {
+   "files": [
+    "django/views/debug.py"
+   ],
+   "entities": [
+    "django/views/debug.py:ExceptionReporter.explicit_or_implicit_cause"
+   ],
+   "turns": 3,
+   "prompt_tokens": [
+    3606,
+    4277,
+    5903
+   ]
+  },
+  "sphinx-doc__sphinx-9367": {
+   "files": [
+    "sphinx/pycode/ast.py"
+   ],
+   "entities": [
+    "sphinx/pycode/ast.py:visit_Tuple"
+   ],
+   "turns": 5,
+   "prompt_tokens": [
+    3455,
+    6357,
+    12827,
+    12957,
+    13129
+   ]
+  },
+  "scikit-learn__scikit-learn-14710": {
+   "files": [
+    "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py"
+   ],
+   "entities": [
+    "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py:BaseHistGradientBoosting._check_early_stopping_scorer"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    5059,
+    5589,
+    15300,
+    15696
+   ]
+  },
+  "matplotlib__matplotlib-25122": {
+   "files": [
+    "lib/matplotlib/mlab.py"
+   ],
+   "entities": [
+    "lib/matplotlib/mlab.py:_spectral_helper"
+   ],
+   "turns": 5,
+   "prompt_tokens": [
+    3625,
+    4132,
+    8513,
+    10695,
+    10903
+   ]
+  },
+  "django__django-12774": {
+   "files": [
+    "django/db/models/query.py"
+   ],
+   "entities": [
+    "django/db/models/query.py:QuerySet.in_bulk"
+   ],
+   "turns": 5,
+   "prompt_tokens": [
+    3578,
+    4449,
+    15204,
+    19141,
+    19277
+   ]
+  },
+  "pytest-dev__pytest-6197": {
+   "files": [
+    "src/_pytest/python.py"
+   ],
+   "entities": [
+    "src/_pytest/python.py:Package.collect"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    4220,
+    4900,
+    15790,
+    20355,
+    20516,
+    24138
+   ]
+  },
+  "scikit-learn__scikit-learn-9288": {
+   "files": [
+    "sklearn/cluster/k_means_.py"
+   ],
+   "entities": [
+    "sklearn/cluster/k_means_.py:KMeans.fit"
+   ],
+   "turns": 5,
+   "prompt_tokens": [
+    4365,
+    5231,
+    14551,
+    14843,
+    14976
+   ]
+  },
+  "scikit-learn__scikit-learn-10297": {
+   "files": [
+    "sklearn/linear_model/ridge.py"
+   ],
+   "entities": [
+    "sklearn/linear_model/ridge.py:_BaseRidgeCV.__init__"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    3722,
+    4285,
+    12820,
+    19271,
+    20833,
+    30007
+   ]
+  },
+  "django__django-13837": {
+   "files": [
+    "django/utils/autoreload.py"
+   ],
+   "entities": [
+    "django/utils/autoreload.py:get_child_arguments"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    3659,
+    4147,
+    8406,
+    8532,
+    9857,
+    9981
+   ]
+  },
+  "sympy__sympy-17318": {
+   "files": [
+    "sympy/simplify/radsimp.py",
+    "sympy/simplify/sqrtdenest.py"
+   ],
+   "entities": [
+    "sympy/simplify/radsimp.py:_split_gcd",
+    "sympy/simplify/sqrtdenest.py:_sqrt_match"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    4216,
+    4862,
+    10165,
+    11310
+   ]
+  },
+  "sympy__sympy-21930": {
+   "files": [
+    "sympy/physics/secondquant.py"
+   ],
+   "entities": [
+    "sympy/physics/secondquant.py:CreateBoson._latex"
+   ],
+   "turns": 7,
+   "prompt_tokens": [
+    3501,
+    4102,
+    7864,
+    15781,
+    16019,
+    23579,
+    23725
+   ]
+  },
+  "django__django-14855": {
+   "files": [
+    "django/contrib/admin/helpers.py"
+   ],
+   "entities": [
+    "django/contrib/admin/helpers.py:AdminReadonlyField.get_admin_url"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    3508,
+    6078,
+    14059,
+    14180
+   ]
+  },
+  "astropy__astropy-14182": {
+   "files": [
+    "astropy/io/ascii/rst.py"
+   ],
+   "entities": [
+    "astropy/io/ascii/rst.py:RST.__init__"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    3833,
+    4375,
+    5155,
+    5306
+   ]
+  },
+  "sympy__sympy-18189": {
+   "files": [
+    "sympy/solvers/diophantine.py"
+   ],
+   "entities": [
+    "sympy/solvers/diophantine.py:diophantine"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    3628,
+    7532,
+    13193,
+    18082,
+    18458,
+    18704
+   ]
+  },
+  "astropy__astropy-13033": {
+   "files": [
+    "astropy/timeseries/core.py"
+   ],
+   "entities": [
+    "astropy/timeseries/core.py:BaseTimeSeries._check_required_columns"
+   ],
+   "turns": 5,
+   "prompt_tokens": [
+    4014,
+    4637,
+    9397,
+    9661,
+    9818
+   ]
+  },
+  "pylint-dev__pylint-7277": {
+   "files": [
+    "pylint/__init__.py"
+   ],
+   "entities": [
+    "pylint/__init__.py:modify_sys_path"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    3601,
+    4276,
+    5567,
+    5906
+   ]
+  },
+  "scikit-learn__scikit-learn-15100": {
+   "files": [
+    "sklearn/feature_extraction/text.py"
+   ],
+   "entities": [
+    "sklearn/feature_extraction/text.py:strip_accents_unicode"
+   ],
+   "turns": 5,
+   "prompt_tokens": [
+    3944,
+    8414,
+    12315,
+    15141,
+    15350
+   ]
+  },
+  "pytest-dev__pytest-10051": {
+   "files": [
+    "src/_pytest/logging.py"
+   ],
+   "entities": [
+    "src/_pytest/logging.py:LogCaptureFixture.get_records"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    3767,
+    4411,
+    13473,
+    13599
+   ]
+  },
+  "pytest-dev__pytest-8399": {
+   "files": [
+    "src/_pytest/unittest.py"
+   ],
+   "entities": [
+    "src/_pytest/unittest.py:_make_xunit_fixture._make_xunit_fixture"
+   ],
+   "turns": 4,
+   "prompt_tokens": [
+    3550,
+    4062,
+    7702,
+    10076
+   ]
+  }
+ },
+ "sonnet-4.5": {
+  "sphinx-doc__sphinx-7757": {
+   "files": [
+    "sphinx/domains/python.py"
+   ],
+   "entities": [
+    "sphinx/domains/python.py:_parse_arglist"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    4299,
+    6903,
+    7685,
+    8686,
+    11018,
+    13498
+   ]
+  },
+  "sphinx-doc__sphinx-11510": {
+   "files": [
+    "sphinx/directives/other.py"
+   ],
+   "entities": [
+    "sphinx/directives/other.py:Include.run"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    5845,
+    7954,
+    9751,
+    11848,
+    13195,
+    13510
+   ]
+  },
+  "sympy__sympy-24213": {
+   "files": [
+    "sympy/physics/units/unitsystem.py"
+   ],
+   "entities": [
+    "sympy/physics/units/unitsystem.py:UnitSystem._collect_factor_and_dimension"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    4425,
+    6705,
+    7392,
+    9927,
+    10589,
+    11396
+   ]
+  },
+  "pydata__xarray-4075": {
+   "files": [
+    "xarray/core/weighted.py"
+   ],
+   "entities": [
+    "xarray/core/weighted.py:Weighted._sum_of_weights"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    4886,
+    6483,
+    9296,
+    11092,
+    12240,
+    11347
+   ]
+  },
+  "matplotlib__matplotlib-24149": {
+   "files": [
+    "lib/matplotlib/cbook/__init__.py",
+    "lib/matplotlib/axes/_axes.py"
+   ],
+   "entities": [
+    "lib/matplotlib/axes/_axes.py:Axes._convert_dx",
+    "lib/matplotlib/cbook/__init__.py:_safe_first_finite"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    5106,
+    7021,
+    8035,
+    9550,
+    10794,
+    10654
+   ]
+  },
+  "sphinx-doc__sphinx-10323": {
+   "files": [
+    "sphinx/directives/code.py"
+   ],
+   "entities": [
+    "sphinx/directives/code.py:LiteralIncludeReader.read"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    5019,
+    6074,
+    7384,
+    10270,
+    12047,
+    11871
+   ]
+  },
+  "django__django-13513": {
+   "files": [
+    "django/views/debug.py"
+   ],
+   "entities": [
+    "django/views/debug.py:ExceptionReporter.get_traceback_frames"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    4414,
+    6160,
+    6969,
+    7494,
+    9259,
+    9254
+   ]
+  },
+  "sphinx-doc__sphinx-9367": {
+   "files": [
+    "sphinx/pycode/ast.py"
+   ],
+   "entities": [
+    "sphinx/pycode/ast.py:_UnparseVisitor.visit_Tuple"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    4247,
+    6264,
+    8083,
+    9808,
+    11050,
+    11163
+   ]
+  },
+  "scikit-learn__scikit-learn-14710": {
+   "files": [
+    "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py"
+   ],
+   "entities": [
+    "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py:BaseHistGradientBoosting._check_early_stopping_scorer"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    6162,
+    8498,
+    9275,
+    10132,
+    10888,
+    11089
+   ]
+  },
+  "matplotlib__matplotlib-25122": {
+   "files": [
+    "lib/matplotlib/mlab.py"
+   ],
+   "entities": [
+    "lib/matplotlib/mlab.py:_spectral_helper"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    4392,
+    5042,
+    5863,
+    7303,
+    7784,
+    7776
+   ]
+  },
+  "django__django-12774": {
+   "files": [
+    "django/db/models/query.py"
+   ],
+   "entities": [
+    "django/db/models/query.py:QuerySet.in_bulk"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    4437,
+    6160,
+    7203,
+    8330,
+    9460,
+    9412
+   ]
+  },
+  "pytest-dev__pytest-6197": {
+   "files": [
+    "src/_pytest/python.py"
+   ],
+   "entities": [],
+   "turns": 6,
+   "prompt_tokens": [
+    5035,
+    7744,
+    10254,
+    12873,
+    14230,
+    14981
+   ]
+  },
+  "scikit-learn__scikit-learn-9288": {
+   "files": [
+    "sklearn/cluster/k_means_.py"
+   ],
+   "entities": [
+    "sklearn/cluster/k_means_.py:k_means"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    5211,
+    7172,
+    8123,
+    10336,
+    11474,
+    12299
+   ]
+  },
+  "scikit-learn__scikit-learn-10297": {
+   "files": [
+    "sklearn/linear_model/ridge.py"
+   ],
+   "entities": [
+    "sklearn/linear_model/ridge.py:RidgeClassifierCV.__init__"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    4569,
+    7666,
+    10087,
+    11686,
+    13307,
+    12951
+   ]
+  },
+  "django__django-13837": {
+   "files": [],
+   "entities": [],
+   "turns": 0,
+   "prompt_tokens": []
+  },
+  "sympy__sympy-17318": {
+   "files": [
+    "sympy/simplify/radsimp.py"
+   ],
+   "entities": [
+    "sympy/simplify/radsimp.py:_split_gcd",
+    "sympy/simplify/radsimp.py:split_surds"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    5037,
+    7153,
+    7925,
+    9250,
+    10315,
+    9980
+   ]
+  },
+  "sympy__sympy-21930": {
+   "files": [
+    "sympy/physics/secondquant.py"
+   ],
+   "entities": [
+    "sympy/physics/secondquant.py:CreateBoson._latex"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    4297,
+    5045,
+    5825,
+    6574,
+    7392,
+    8087
+   ]
+  },
+  "django__django-14855": {
+   "files": [
+    "django/contrib/admin/helpers.py"
+   ],
+   "entities": [
+    "django/contrib/admin/helpers.py:AdminReadonlyField.get_admin_url"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    4329,
+    5482,
+    6318,
+    7533,
+    8338,
+    8562
+   ]
+  },
+  "astropy__astropy-14182": {
+   "files": [
+    "astropy/io/ascii/rst.py"
+   ],
+   "entities": [
+    "astropy/io/ascii/rst.py:RST.__init__"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    4689,
+    6478,
+    8784,
+    10062,
+    11046,
+    10959
+   ]
+  },
+  "sympy__sympy-18189": {
+   "files": [
+    "sympy/solvers/diophantine.py"
+   ],
+   "entities": [
+    "sympy/solvers/diophantine.py:diophantine"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    4419,
+    6886,
+    8018,
+    12752,
+    14183,
+    14104
+   ]
+  },
+  "astropy__astropy-13033": {
+   "files": [
+    "astropy/timeseries/core.py"
+   ],
+   "entities": [
+    "astropy/timeseries/core.py:BaseTimeSeries._check_required_columns"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    4835,
+    8530,
+    9989,
+    11360,
+    12130,
+    12358
+   ]
+  },
+  "pylint-dev__pylint-7277": {
+   "files": [
+    "pylint/__init__.py"
+   ],
+   "entities": [
+    "pylint/__init__.py:modify_sys_path"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    4410,
+    6155,
+    7757,
+    9087,
+    10609,
+    10397
+   ]
+  },
+  "scikit-learn__scikit-learn-15100": {
+   "files": [
+    "sklearn/feature_extraction/text.py"
+   ],
+   "entities": [
+    "sklearn/feature_extraction/text.py:strip_accents_unicode"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    4785,
+    6915,
+    7742,
+    8895,
+    9929,
+    10011
+   ]
+  },
+  "pytest-dev__pytest-10051": {
+   "files": [
+    "src/_pytest/logging.py"
+   ],
+   "entities": [
+    "src/_pytest/logging.py:LogCaptureHandler.reset"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    4529,
+    6430,
+    7455,
+    8864,
+    10110,
+    10658
+   ]
+  },
+  "pytest-dev__pytest-8399": {
+   "files": [
+    "src/_pytest/unittest.py"
+   ],
+   "entities": [
+    "src/_pytest/unittest.py:_make_xunit_fixture"
+   ],
+   "turns": 6,
+   "prompt_tokens": [
+    4361,
+    7008,
+    9153,
+    10735,
+    11816,
+    13436
+   ]
+  }
+ }
+}

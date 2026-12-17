@@ -1,0 +1,919 @@
+{
+ "seed": 20261217,
+ "sources": [
+  "https://huggingface.co/datasets/OpenHands/SWE-bench_Verified-locagent/resolve/ffa2f8bf98d03bc317695ad31594cd080d503a76/data/test-00000-of-00001.parquet",
+  "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/verified-00000-of-00001.parquet"
+ ],
+ "excluded": [
+  "runs/ref/codescout/data/swe_smith/train.parquet",
+  "https://huggingface.co/datasets/OpenHands/SWE-Gym-code-search/resolve/1ac367bc9c3ce64ae04d70c742a419615c06d6e4/data/train-00000-of-00001.parquet",
+  "https://huggingface.co/datasets/OpenHands/SWE-rebench-code-search/resolve/b4e0432105eef4bf7b2f4cfad41b9167af3f418c/data/train-00000-of-00001.parquet"
+ ],
+ "skipped": [
+  [
+   "sympy__sympy-20590",
+   "fix edits no existing Python function"
+  ],
+  [
+   "sympy__sympy-13757",
+   "fix edits no existing Python function"
+  ],
+  [
+   "sympy__sympy-16886",
+   "fix edits no existing Python function"
+  ],
+  [
+   "cyclotruc__gitingest-134",
+   "fix edits no existing Python function"
+  ],
+  [
+   "pyca__cryptography-12812",
+   "fix edits no existing Python function"
+  ],
+  [
+   "apify__crawlee-python-1155",
+   "fix edits no existing Python function"
+  ]
+ ],
+ "issues": [
+  {
+   "set": "verified",
+   "instance_id": "django__django-13837",
+   "repo": "django/django",
+   "base_commit": "415f50298f97fb17f841a9df38d995ccf347dfcc",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "django/utils/autoreload.py"
+    ],
+    "entities": [
+     "django/utils/autoreload.py:get_child_arguments"
+    ]
+   },
+   "text_sha256": "34e44d1cfd0354cf9ed68afafef69789c59418e2ea0620e23b6402522a2ae4ac"
+  },
+  {
+   "set": "verified",
+   "instance_id": "django__django-12774",
+   "repo": "django/django",
+   "base_commit": "67f9d076cfc1858b94f9ed6d1a5ce2327dcc8d0d",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "django/db/models/query.py"
+    ],
+    "entities": [
+     "django/db/models/query.py:QuerySet.in_bulk"
+    ]
+   },
+   "text_sha256": "8c35fba9272466eec8851a624ea13c5c07eb184359c94dfb922efed85b0fc3b6"
+  },
+  {
+   "set": "verified",
+   "instance_id": "django__django-13513",
+   "repo": "django/django",
+   "base_commit": "6599608c4d0befdcb820ddccce55f183f247ae4f",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "django/views/debug.py"
+    ],
+    "entities": [
+     "django/views/debug.py:ExceptionReporter.get_traceback_frames"
+    ]
+   },
+   "text_sha256": "db52b2ac85d9ffdc2d35533770ede3c4c61472b7e111b351053abd0d678468d5"
+  },
+  {
+   "set": "verified",
+   "instance_id": "pylint-dev__pylint-7277",
+   "repo": "pylint-dev/pylint",
+   "base_commit": "684a1d6aa0a6791e20078bc524f97c8906332390",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "pylint/__init__.py"
+    ],
+    "entities": [
+     "pylint/__init__.py:modify_sys_path"
+    ]
+   },
+   "text_sha256": "dc1d852f34bf1341c1a0ba290aba65e3cd34b15cc2060f5c96e5eaa4fdf946d5"
+  },
+  {
+   "set": "verified",
+   "instance_id": "django__django-14855",
+   "repo": "django/django",
+   "base_commit": "475cffd1d64c690cdad16ede4d5e81985738ceb4",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "django/contrib/admin/helpers.py"
+    ],
+    "entities": [
+     "django/contrib/admin/helpers.py:AdminReadonlyField.get_admin_url"
+    ]
+   },
+   "text_sha256": "7c113fe11bfa67ad47de43ed350aab131ae71456dec54707251ac2e79d5de7b9"
+  },
+  {
+   "set": "verified",
+   "instance_id": "sphinx-doc__sphinx-9367",
+   "repo": "sphinx-doc/sphinx",
+   "base_commit": "6918e69600810a4664e53653d6ff0290c3c4a788",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "sphinx/pycode/ast.py"
+    ],
+    "entities": [
+     "sphinx/pycode/ast.py:_UnparseVisitor.visit_Tuple"
+    ]
+   },
+   "text_sha256": "0194a1f3d78c24e2cd8d0647655aec554403841bf37f6a97294bdc909de61241"
+  },
+  {
+   "set": "verified",
+   "instance_id": "sympy__sympy-17318",
+   "repo": "sympy/sympy",
+   "base_commit": "d4e0231b08147337745dcf601e62de7eefe2fb2d",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "sympy/simplify/radsimp.py",
+     "sympy/simplify/sqrtdenest.py"
+    ],
+    "entities": [
+     "sympy/simplify/radsimp.py:rad_rationalize",
+     "sympy/simplify/radsimp.py:split_surds",
+     "sympy/simplify/sqrtdenest.py:_sqrt_match"
+    ]
+   },
+   "text_sha256": "8a310f20c7a096a6254d15f08997beaed275576879e726690cc2a8de13e47e3c"
+  },
+  {
+   "set": "verified",
+   "instance_id": "sphinx-doc__sphinx-7757",
+   "repo": "sphinx-doc/sphinx",
+   "base_commit": "212fd67b9f0b4fae6a7c3501fdf1a9a5b2801329",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "sphinx/util/inspect.py"
+    ],
+    "entities": [
+     "sphinx/util/inspect.py:signature_from_str"
+    ]
+   },
+   "text_sha256": "3f43b5effb6183c93b07ad0706394845cec8f7306b6fad5d9b60b531bad2328d"
+  },
+  {
+   "set": "verified",
+   "instance_id": "pytest-dev__pytest-6197",
+   "repo": "pytest-dev/pytest",
+   "base_commit": "e856638ba086fcf5bebf1bebea32d5cf78de87b4",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "src/_pytest/python.py"
+    ],
+    "entities": [
+     "src/_pytest/python.py:Module.__init__",
+     "src/_pytest/python.py:Package.collect",
+     "src/_pytest/python.py:PyobjMixin._mount_obj_if_needed",
+     "src/_pytest/python.py:PyobjMixin.obj"
+    ]
+   },
+   "text_sha256": "ca576fd3db872eac6366a70f11be67886795dbb95d5719f2f9e8ff617c698371"
+  },
+  {
+   "set": "verified",
+   "instance_id": "pytest-dev__pytest-8399",
+   "repo": "pytest-dev/pytest",
+   "base_commit": "6e7dc8bac831cd8cf7a53b08efa366bd84f0c0fe",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "src/_pytest/python.py",
+     "src/_pytest/unittest.py"
+    ],
+    "entities": [
+     "src/_pytest/python.py:Class._inject_setup_class_fixture",
+     "src/_pytest/python.py:Class._inject_setup_method_fixture",
+     "src/_pytest/python.py:Module._inject_setup_function_fixture",
+     "src/_pytest/python.py:Module._inject_setup_module_fixture",
+     "src/_pytest/unittest.py:_make_xunit_fixture"
+    ]
+   },
+   "text_sha256": "2471cd247002e8cb4c9cff40999a0841dbfea96004fb15d6df9c23528395c011"
+  },
+  {
+   "set": "verified",
+   "instance_id": "sympy__sympy-21930",
+   "repo": "sympy/sympy",
+   "base_commit": "de446c6d85f633271dfec1452f6f28ea783e293f",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "sympy/physics/secondquant.py"
+    ],
+    "entities": [
+     "sympy/physics/secondquant.py:AntiSymmetricTensor._latex",
+     "sympy/physics/secondquant.py:CreateBoson._latex",
+     "sympy/physics/secondquant.py:CreateFermion._latex"
+    ]
+   },
+   "text_sha256": "867fbad616cdb7324c99258b4bd7ad7f6b4a2fb66f7945b669f9ae279ad38535"
+  },
+  {
+   "set": "verified",
+   "instance_id": "pydata__xarray-4075",
+   "repo": "pydata/xarray",
+   "base_commit": "19b088636eb7d3f65ab7a1046ac672e0689371d8",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "xarray/core/weighted.py"
+    ],
+    "entities": [
+     "xarray/core/weighted.py:Weighted._sum_of_weights"
+    ]
+   },
+   "text_sha256": "d1cc08eec285573fc56f2a58a623e0b7adf33e6f75fd16b4214dd1db4b3e46a6"
+  },
+  {
+   "set": "verified",
+   "instance_id": "astropy__astropy-14182",
+   "repo": "astropy/astropy",
+   "base_commit": "a5917978be39d13cd90b517e1de4e7a539ffaa48",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "astropy/io/ascii/rst.py"
+    ],
+    "entities": [
+     "astropy/io/ascii/rst.py:RST.__init__",
+     "astropy/io/ascii/rst.py:RST.write"
+    ]
+   },
+   "text_sha256": "2f743a72613ab0e8e063ff7b7f0a233015ad12ba14992625d9f84b315fa885fd"
+  },
+  {
+   "set": "verified",
+   "instance_id": "sympy__sympy-24213",
+   "repo": "sympy/sympy",
+   "base_commit": "e8c22f6eac7314be8d92590bfff92ced79ee03e2",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "sympy/physics/units/unitsystem.py"
+    ],
+    "entities": [
+     "sympy/physics/units/unitsystem.py:UnitSystem._collect_factor_and_dimension"
+    ]
+   },
+   "text_sha256": "643ce391df54dc5676bb5ccb2bc1f1a1963be8b0f54cee9bc816a1fe1ca2310b"
+  },
+  {
+   "set": "verified",
+   "instance_id": "scikit-learn__scikit-learn-14710",
+   "repo": "scikit-learn/scikit-learn",
+   "base_commit": "4b6273b87442a4437d8b3873ea3022ae163f4fdf",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py"
+    ],
+    "entities": [
+     "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py:BaseHistGradientBoosting._check_early_stopping_scorer"
+    ]
+   },
+   "text_sha256": "a2ab68a76bfcf2cb56a50c1e385a1b1bcbdc8ec024121323193d7034f2075d4f"
+  },
+  {
+   "set": "verified",
+   "instance_id": "scikit-learn__scikit-learn-9288",
+   "repo": "scikit-learn/scikit-learn",
+   "base_commit": "3eacf948e0f95ef957862568d87ce082f378e186",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "sklearn/cluster/k_means_.py"
+    ],
+    "entities": [
+     "sklearn/cluster/k_means_.py:k_means"
+    ]
+   },
+   "text_sha256": "4c6be4c6f8f699371300fb64162cb969da421307c54fc0743c0f78ae90c09b2b"
+  },
+  {
+   "set": "verified",
+   "instance_id": "sphinx-doc__sphinx-10323",
+   "repo": "sphinx-doc/sphinx",
+   "base_commit": "31eba1a76dd485dc633cae48227b46879eda5df4",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "sphinx/directives/code.py"
+    ],
+    "entities": [
+     "sphinx/directives/code.py:LiteralIncludeReader.read"
+    ]
+   },
+   "text_sha256": "789a19432537c3948b2c7389aa497711b6ec5a68c9f0d8c3ce2b73eb15f57753"
+  },
+  {
+   "set": "verified",
+   "instance_id": "astropy__astropy-13033",
+   "repo": "astropy/astropy",
+   "base_commit": "298ccb478e6bf092953bca67a3d29dc6c35f6752",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "astropy/timeseries/core.py"
+    ],
+    "entities": [
+     "astropy/timeseries/core.py:BaseTimeSeries._check_required_columns"
+    ]
+   },
+   "text_sha256": "a295c83e68ff62290947b0796b75659b94621b7f2340d6f0055512d04be3f1d1"
+  },
+  {
+   "set": "verified",
+   "instance_id": "sympy__sympy-18189",
+   "repo": "sympy/sympy",
+   "base_commit": "1923822ddf8265199dbd9ef9ce09641d3fd042b9",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "sympy/solvers/diophantine.py"
+    ],
+    "entities": [
+     "sympy/solvers/diophantine.py:diophantine"
+    ]
+   },
+   "text_sha256": "7c3dbee591c8248e8411469c75edcf733756664c61dac40611ba50a9dab45cae"
+  },
+  {
+   "set": "verified",
+   "instance_id": "matplotlib__matplotlib-24149",
+   "repo": "matplotlib/matplotlib",
+   "base_commit": "af39f1edffcd828f05cfdd04f2e59506bb4a27bc",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "lib/matplotlib/axes/_axes.py"
+    ],
+    "entities": [
+     "lib/matplotlib/axes/_axes.py:Axes._convert_dx"
+    ]
+   },
+   "text_sha256": "e45198b3ac6b31622abb846680415a32e52d5ed8fc60c85953b9f0deb461b6af"
+  },
+  {
+   "set": "verified",
+   "instance_id": "sphinx-doc__sphinx-11510",
+   "repo": "sphinx-doc/sphinx",
+   "base_commit": "6cb783c0024a873722952a67ebb9f41771c8eb6d",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "sphinx/directives/other.py"
+    ],
+    "entities": [
+     "sphinx/directives/other.py:Include.run"
+    ]
+   },
+   "text_sha256": "e7ae2e2a1619fdc7fa58451dae12c5dd8b268002fdb30b4b3f457a6a9ef26762"
+  },
+  {
+   "set": "verified",
+   "instance_id": "matplotlib__matplotlib-25122",
+   "repo": "matplotlib/matplotlib",
+   "base_commit": "5ec2bd279729ff534719b8bf238dbbca907b93c5",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "lib/matplotlib/mlab.py"
+    ],
+    "entities": [
+     "lib/matplotlib/mlab.py:_spectral_helper"
+    ]
+   },
+   "text_sha256": "30f322bb014d478fa18bfb886ae986dc6bf1dc3d16c4f0b10cda5f2560a3296b"
+  },
+  {
+   "set": "verified",
+   "instance_id": "scikit-learn__scikit-learn-10297",
+   "repo": "scikit-learn/scikit-learn",
+   "base_commit": "b90661d6a46aa3619d3eec94d5281f5888add501",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "sklearn/linear_model/ridge.py"
+    ],
+    "entities": [
+     "sklearn/linear_model/ridge.py:RidgeClassifierCV.__init__"
+    ]
+   },
+   "text_sha256": "80b289fedf3bc996489e3ce2ce6f575ea7c8153524ea8736ccd7e0dad0c29a41"
+  },
+  {
+   "set": "verified",
+   "instance_id": "pytest-dev__pytest-10051",
+   "repo": "pytest-dev/pytest",
+   "base_commit": "aa55975c7d3f6c9f6d7f68accc41bb7cadf0eb9a",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "src/_pytest/logging.py"
+    ],
+    "entities": [
+     "src/_pytest/logging.py:LogCaptureFixture.clear"
+    ]
+   },
+   "text_sha256": "c8f618a73662951809b75d56e2f6743203138a82223c2a963e6de26f2fa3199c"
+  },
+  {
+   "set": "verified",
+   "instance_id": "scikit-learn__scikit-learn-15100",
+   "repo": "scikit-learn/scikit-learn",
+   "base_commit": "af8a6e592a1a15d92d77011856d5aa0ec4db4c6c",
+   "created_at": "",
+   "truth": {
+    "files": [
+     "sklearn/feature_extraction/text.py"
+    ],
+    "entities": [
+     "sklearn/feature_extraction/text.py:strip_accents_unicode"
+    ]
+   },
+   "text_sha256": "b77ba0094810ffb21a5f1fe01b16786055bb1a4d20663b52f38cf52395c76f8d"
+  },
+  {
+   "set": "live",
+   "instance_id": "sissbruecker__linkding-984",
+   "repo": "sissbruecker/linkding",
+   "base_commit": "c5a300a4357d40d202f92dd08894ea520f2ade3f",
+   "created_at": "2025-02-08 09:28:44",
+   "truth": {
+    "files": [
+     "bookmarks/views/bookmarks.py"
+    ],
+    "entities": [
+     "bookmarks/views/bookmarks.py:shared"
+    ]
+   },
+   "text_sha256": "6516bbacfe4305285b05cfbaaeab89417db7c7868b85117c68c360206f3d2b3c"
+  },
+  {
+   "set": "live",
+   "instance_id": "instructlab__instructlab-3045",
+   "repo": "instructlab/instructlab",
+   "base_commit": "a833900d537ec15b50ef2288891ebfc2fa693f22",
+   "created_at": "2025-01-28 21:07:27",
+   "truth": {
+    "files": [
+     "src/instructlab/configuration.py",
+     "src/instructlab/defaults.py"
+    ],
+    "entities": [
+     "src/instructlab/defaults.py:_InstructlabDefaults.SEED_FILE"
+    ]
+   },
+   "text_sha256": "4939f0af1fcd12551649e51f33445112360229a0819a922be29a652a72e955b4"
+  },
+  {
+   "set": "live",
+   "instance_id": "keras-team__keras-20123",
+   "repo": "keras-team/keras",
+   "base_commit": "6fd4873a367d20624105967c5be0d451f72f946d",
+   "created_at": "2024-08-15 00:23:56",
+   "truth": {
+    "files": [
+     "keras/src/trainers/data_adapters/py_dataset_adapter.py"
+    ],
+    "entities": [
+     "keras/src/trainers/data_adapters/py_dataset_adapter.py:OrderedEnqueuer.__init__",
+     "keras/src/trainers/data_adapters/py_dataset_adapter.py:OrderedEnqueuer._run",
+     "keras/src/trainers/data_adapters/py_dataset_adapter.py:OrderedEnqueuer._wait_queue",
+     "keras/src/trainers/data_adapters/py_dataset_adapter.py:OrderedEnqueuer.get",
+     "keras/src/trainers/data_adapters/py_dataset_adapter.py:PyDatasetAdapter._get_iterator",
+     "keras/src/trainers/data_adapters/py_dataset_adapter.py:PyDatasetAdapter._make_multiprocessed_generator_fn",
+     "keras/src/trainers/data_adapters/py_dataset_adapter.py:PyDatasetAdapter.get_tf_dataset",
+     "keras/src/trainers/data_adapters/py_dataset_adapter.py:PyDatasetAdapter.on_epoch_begin",
+     "keras/src/trainers/data_adapters/py_dataset_adapter.py:PyDatasetEnqueuer.__del__",
+     "keras/src/trainers/data_adapters/py_dataset_adapter.py:PyDatasetEnqueuer.__init__",
+     "keras/src/trainers/data_adapters/py_dataset_adapter.py:PyDatasetEnqueuer._send_py_dataset",
+     "keras/src/trainers/data_adapters/py_dataset_adapter.py:PyDatasetEnqueuer.get",
+     "keras/src/trainers/data_adapters/py_dataset_adapter.py:PyDatasetEnqueuer.is_running",
+     "keras/src/trainers/data_adapters/py_dataset_adapter.py:PyDatasetEnqueuer.start",
+     "keras/src/trainers/data_adapters/py_dataset_adapter.py:PyDatasetEnqueuer.stop",
+     "keras/src/trainers/data_adapters/py_dataset_adapter.py:get_index"
+    ]
+   },
+   "text_sha256": "e8e6ccf95de97d7f89d29ebdc769fb5ba7489e894e61a281a01ba4cc3288bb27"
+  },
+  {
+   "set": "live",
+   "instance_id": "pytorch__torchtune-2342",
+   "repo": "pytorch/torchtune",
+   "base_commit": "059cad9c1c0b684ec095634992468eca18bbd395",
+   "created_at": "2025-02-04 18:21:36",
+   "truth": {
+    "files": [
+     "torchtune/models/qwen2/_tokenizer.py",
+     "torchtune/models/qwen2_5/_tokenizer.py"
+    ],
+    "entities": [
+     "torchtune/models/qwen2/_tokenizer.py:Qwen2Tokenizer.__init__",
+     "torchtune/models/qwen2_5/_tokenizer.py:Qwen2_5Tokenizer.__init__"
+    ]
+   },
+   "text_sha256": "a5e9f19c87d90acd0be36e12ed8ea253435fa50669d61a718f0fd56e2ce0a8d0"
+  },
+  {
+   "set": "live",
+   "instance_id": "aws-cloudformation__cfn-lint-3475",
+   "repo": "aws-cloudformation/cfn-lint",
+   "base_commit": "78e9fa96152d186ec7086d741f5f8ddaba1315e8",
+   "created_at": "2024-07-08 17:04:23",
+   "truth": {
+    "files": [
+     "src/cfnlint/rules/functions/GetAtt.py",
+     "src/cfnlint/schema/_getatts.py"
+    ],
+    "entities": [
+     "src/cfnlint/rules/functions/GetAtt.py:GetAtt._resolve_getatt",
+     "src/cfnlint/schema/_getatts.py:GetAtts.__init__"
+    ]
+   },
+   "text_sha256": "1264d868d3c397965336f43d6aab0db76536fa697fbff1453db40d492555808d"
+  },
+  {
+   "set": "live",
+   "instance_id": "kubernetes-client__python-2303",
+   "repo": "kubernetes-client/python",
+   "base_commit": "4da83df8f0c0b97554e2f8a130218ca3b1396062",
+   "created_at": "2024-10-30 19:51:36",
+   "truth": {
+    "files": [
+     "kubernetes/base/config/exec_provider.py",
+     "kubernetes/base/config/kube_config.py"
+    ],
+    "entities": [
+     "kubernetes/base/config/exec_provider.py:ExecProvider.__init__",
+     "kubernetes/base/config/exec_provider.py:ExecProvider.run",
+     "kubernetes/base/config/kube_config.py:KubeConfigLoader._load_from_exec_plugin"
+    ]
+   },
+   "text_sha256": "17d22a0dcbb253f3f8988be3f4271c181ccb7bf767b0ed8023a83fc63fc568f5"
+  },
+  {
+   "set": "live",
+   "instance_id": "reflex-dev__reflex-4230",
+   "repo": "reflex-dev/reflex",
+   "base_commit": "3eab2b6e7d8dab972b9e5714a845777d664e7ecb",
+   "created_at": "2024-10-23 20:45:37",
+   "truth": {
+    "files": [
+     "reflex/state.py"
+    ],
+    "entities": [
+     "reflex/state.py:StateManagerDisk.populate_substates"
+    ]
+   },
+   "text_sha256": "347fbe6fced376b089ecdf08ed5eff6e9b157d85b815dc67db2588293727f5c3"
+  },
+  {
+   "set": "live",
+   "instance_id": "patroni__patroni-3310",
+   "repo": "patroni/patroni",
+   "base_commit": "5ed4d33f7da60a7780a5693c677bcb82249a92f5",
+   "created_at": "2025-03-14 08:28:31",
+   "truth": {
+    "files": [
+     "patroni/ha.py"
+    ],
+    "entities": [
+     "patroni/ha.py:Ha.get_failover_candidates",
+     "patroni/ha.py:Ha.is_failover_possible"
+    ]
+   },
+   "text_sha256": "6601d03a701a0e7c7bebf959d0b3d0b40a138695a593f5f3feb459006feb5e83"
+  },
+  {
+   "set": "live",
+   "instance_id": "privacyidea__privacyidea-4251",
+   "repo": "privacyidea/privacyidea",
+   "base_commit": "a44f38b40a61c5b91e6de68d20d27ed01d3ccb56",
+   "created_at": "2025-02-17 14:51:01",
+   "truth": {
+    "files": [
+     "privacyidea/lib/eventhandler/base.py",
+     "privacyidea/lib/eventhandler/scripthandler.py"
+    ],
+    "entities": [
+     "privacyidea/lib/eventhandler/base.py:BaseEventHandler.__init__",
+     "privacyidea/lib/eventhandler/base.py:BaseEventHandler.check_condition",
+     "privacyidea/lib/eventhandler/base.py:BaseEventHandler.conditions",
+     "privacyidea/lib/eventhandler/scripthandler.py:ScriptEventHandler.__init__",
+     "privacyidea/lib/eventhandler/scripthandler.py:ScriptEventHandler.actions",
+     "privacyidea/lib/eventhandler/scripthandler.py:ScriptEventHandler.allowed_positions",
+     "privacyidea/lib/eventhandler/scripthandler.py:ScriptEventHandler.do"
+    ]
+   },
+   "text_sha256": "a8cf9db9fb03d520ad412156be3c2429f722e23ab7326f228e88a1a23d087cff"
+  },
+  {
+   "set": "live",
+   "instance_id": "pdm-project__pdm-3170",
+   "repo": "pdm-project/pdm",
+   "base_commit": "ff9e871af1ee6ff55267342e1f6f3889ab55278b",
+   "created_at": "2024-09-19 07:54:05",
+   "truth": {
+    "files": [
+     "src/pdm/utils.py"
+    ],
+    "entities": [
+     "src/pdm/utils.py:expand_env_vars"
+    ]
+   },
+   "text_sha256": "da214c8e7185b7b046a8d9cf903cbcd543976e4950fbf0e3beb7c06531dcb445"
+  },
+  {
+   "set": "live",
+   "instance_id": "ag2ai__faststream-1796",
+   "repo": "ag2ai/faststream",
+   "base_commit": "d44da7516ef72d9ce9e0e214facabe13b901681e",
+   "created_at": "2024-09-16 16:15:42",
+   "truth": {
+    "files": [
+     "faststream/broker/fastapi/route.py",
+     "faststream/nats/response.py"
+    ],
+    "entities": [
+     "faststream/broker/fastapi/route.py:make_fastapi_execution",
+     "faststream/nats/response.py:NatsResponse.__init__"
+    ]
+   },
+   "text_sha256": "744ba4bea274a25fc5ede12d7939b730e68f4a219c6621fab1996a22bea6e0d3"
+  },
+  {
+   "set": "live",
+   "instance_id": "python-attrs__attrs-1417",
+   "repo": "python-attrs/attrs",
+   "base_commit": "19943b775d40c018e844f2cb1728442f58112a3b",
+   "created_at": "2025-03-12 16:48:42",
+   "truth": {
+    "files": [
+     "src/attr/_make.py"
+    ],
+    "entities": [
+     "src/attr/_make.py:_transform_attrs"
+    ]
+   },
+   "text_sha256": "c1ed80faa65d002e3a0f95a3fcb4c9cde6bee5c6fb79b8ac686f4748528f24e1"
+  },
+  {
+   "set": "live",
+   "instance_id": "python-telegram-bot__python-telegram-bot-4673",
+   "repo": "python-telegram-bot/python-telegram-bot",
+   "base_commit": "2d5f4a68bbf4689103db596576f719f6237f3d77",
+   "created_at": "2025-02-07 11:08:24",
+   "truth": {
+    "files": [
+     "telegram/ext/_application.py",
+     "telegram/ext/_updater.py"
+    ],
+    "entities": [
+     "telegram/ext/_application.py:Application.__run",
+     "telegram/ext/_application.py:Application.run_polling",
+     "telegram/ext/_application.py:Application.run_webhook",
+     "telegram/ext/_updater.py:Updater._bootstrap",
+     "telegram/ext/_updater.py:Updater._network_loop_retry",
+     "telegram/ext/_updater.py:Updater._start_polling",
+     "telegram/ext/_updater.py:Updater.start_polling",
+     "telegram/ext/_updater.py:Updater.start_webhook"
+    ]
+   },
+   "text_sha256": "79cd1158bf5a6165995a62021e007f3cc7fb1ac21a8568785a15eae6e4c29c66"
+  },
+  {
+   "set": "live",
+   "instance_id": "sdv-dev__SDV-2472",
+   "repo": "sdv-dev/SDV",
+   "base_commit": "6941081bdedabb2ba275b17a82a2d137d373ca47",
+   "created_at": "2025-04-17 21:31:14",
+   "truth": {
+    "files": [
+     "sdv/single_table/base.py"
+    ],
+    "entities": [
+     "sdv/single_table/base.py:BaseSingleTableSynthesizer.sample",
+     "sdv/single_table/base.py:BaseSynthesizer.__init__",
+     "sdv/single_table/base.py:BaseSynthesizer.fit"
+    ]
+   },
+   "text_sha256": "0704642f9fb7cd4a305840bc58a18cbb168c540e463d79dfb2546ca5d7b89bf3"
+  },
+  {
+   "set": "live",
+   "instance_id": "jupyterlab__jupyter-ai-989",
+   "repo": "jupyterlab/jupyter-ai",
+   "base_commit": "7b4a708ad6e4cb0119102041bd86f98015bc4900",
+   "created_at": "2024-09-10 16:13:59",
+   "truth": {
+    "files": [
+     "packages/jupyter-ai/jupyter_ai/chat_handlers/learn.py",
+     "packages/jupyter-ai/jupyter_ai/document_loaders/directory.py"
+    ],
+    "entities": [
+     "packages/jupyter-ai/jupyter_ai/chat_handlers/learn.py:LearnChatHandler.process_message",
+     "packages/jupyter-ai/jupyter_ai/document_loaders/directory.py:collect_filepaths"
+    ]
+   },
+   "text_sha256": "372f61ac5bf1c1e49f55db34281a921b1bce86b53564ec86552a262c1fa9161f"
+  },
+  {
+   "set": "live",
+   "instance_id": "pwr-solaar__solaar-2745",
+   "repo": "pwr-Solaar/Solaar",
+   "base_commit": "382e0b6797af1dd7a3ec05365d23fe95f974c8c8",
+   "created_at": "2025-01-01 21:34:02",
+   "truth": {
+    "files": [
+     "lib/logitech_receiver/hidpp20.py"
+    ],
+    "entities": [
+     "lib/logitech_receiver/hidpp20.py:decipher_adc_measurement",
+     "lib/logitech_receiver/hidpp20.py:decipher_battery_unified",
+     "lib/logitech_receiver/hidpp20.py:decipher_battery_voltage"
+    ]
+   },
+   "text_sha256": "ec9a4d2330c27bbf566c08751287204af9d7f1b1861bf94ba375357503bef101"
+  },
+  {
+   "set": "live",
+   "instance_id": "quantumlib__Cirq-7293",
+   "repo": "quantumlib/Cirq",
+   "base_commit": "5112418cf892512511bb20a37ddbbca36cb85bda",
+   "created_at": "2025-04-21 22:50:53",
+   "truth": {
+    "files": [
+     "cirq-core/cirq/ops/matrix_gates.py"
+    ],
+    "entities": [
+     "cirq-core/cirq/ops/matrix_gates.py:MatrixGate._circuit_diagram_info_"
+    ]
+   },
+   "text_sha256": "927441bbd75822ee77a64292c0117dfab9d8a5bd86a5face2963a9d1a2081824"
+  },
+  {
+   "set": "live",
+   "instance_id": "amoffat__sh-750",
+   "repo": "amoffat/sh",
+   "base_commit": "11f55d5db6df0ce8571268a1e6c1179d88a1e9ed",
+   "created_at": "2025-02-23 10:36:17",
+   "truth": {
+    "files": [
+     "sh.py"
+    ],
+    "entities": [
+     "sh.py:get_exc_exit_code_would_raise"
+    ]
+   },
+   "text_sha256": "63726a753fa5ca7e3aec19b33e78b47cdfc1d8d305ffa6a3ea9a97c7f4a253fb"
+  },
+  {
+   "set": "live",
+   "instance_id": "theoehrly__fast-f1-699",
+   "repo": "theOehrly/Fast-F1",
+   "base_commit": "1482a077ece15e1d5a1a719faeda36d7906a6bb8",
+   "created_at": "2025-03-03 22:45:42",
+   "truth": {
+    "files": [
+     "fastf1/core.py"
+    ],
+    "entities": [
+     "fastf1/core.py:Session._load_drivers_results"
+    ]
+   },
+   "text_sha256": "c801a033267748faf08655f84978dfa3eb0f4608522c9d481c53dcaaf06a2cbd"
+  },
+  {
+   "set": "live",
+   "instance_id": "ansible__ansible-lint-4566",
+   "repo": "ansible/ansible-lint",
+   "base_commit": "3fe9fb5cc3d9b2ffa5226b662f07319ae52480f5",
+   "created_at": "2025-03-31 12:48:25",
+   "truth": {
+    "files": [
+     "src/ansiblelint/utils.py"
+    ],
+    "entities": [
+     "src/ansiblelint/utils.py:HandleChildren._rolepath",
+     "src/ansiblelint/utils.py:parse_fqcn"
+    ]
+   },
+   "text_sha256": "7cea928ba74d26f53e224bde0ff39f35140d7dffe59dd01ac246901765226f7b"
+  },
+  {
+   "set": "live",
+   "instance_id": "meta-llama__llama-stack-1105",
+   "repo": "meta-llama/llama-stack",
+   "base_commit": "c91e3552a3d2644a9068250594d88764b1cbeaf9",
+   "created_at": "2025-02-14 14:59:35",
+   "truth": {
+    "files": [
+     "llama_stack/cli/stack/run.py",
+     "llama_stack/distribution/datatypes.py",
+     "llama_stack/distribution/server/server.py"
+    ],
+    "entities": [
+     "llama_stack/cli/stack/run.py:StackRun._add_arguments",
+     "llama_stack/cli/stack/run.py:StackRun._run_stack_run_cmd",
+     "llama_stack/distribution/server/server.py:main"
+    ]
+   },
+   "text_sha256": "7454bd5b73d3ba9ea00756fd37344dfc7b848f4e9174a959f0d754240b1059a1"
+  },
+  {
+   "set": "live",
+   "instance_id": "pvlib__pvlib-python-2292",
+   "repo": "pvlib/pvlib-python",
+   "base_commit": "4b113ab852b31df67db5f830833111e1159f4a51",
+   "created_at": "2024-11-06 21:13:16",
+   "truth": {
+    "files": [
+     "pvlib/snow.py"
+    ],
+    "entities": [
+     "pvlib/snow.py:coverage_nrel",
+     "pvlib/snow.py:fully_covered_nrel"
+    ]
+   },
+   "text_sha256": "8ea73c371e34a4574f803336440172d615c001d221239985edcf38ba3258b2b7"
+  },
+  {
+   "set": "live",
+   "instance_id": "flexget__flexget-4306",
+   "repo": "Flexget/Flexget",
+   "base_commit": "05c34fe1d7028d6a81e94e4dce99bfc62efd1e91",
+   "created_at": "2025-03-13 17:32:48",
+   "truth": {
+    "files": [
+     "flexget/plugins/clients/qbittorrent.py"
+    ],
+    "entities": [
+     "flexget/plugins/clients/qbittorrent.py:OutputQBitTorrent.add_entries"
+    ]
+   },
+   "text_sha256": "d6fd0d25f2f74788ed2b7a75454e4c0160baa8178132e57ec26355519f274b87"
+  },
+  {
+   "set": "live",
+   "instance_id": "Pyomo__pyomo-3588",
+   "repo": "Pyomo/pyomo",
+   "base_commit": "175353ce8fac5b38728007b0d7f5e1c1335dddf3",
+   "created_at": "2025-04-30 20:00:24",
+   "truth": {
+    "files": [
+     "pyomo/common/log.py",
+     "pyomo/common/tee.py"
+    ],
+    "entities": [
+     "pyomo/common/log.py:_LastResortRedirector.__enter__",
+     "pyomo/common/log.py:_LastResortRedirector.__exit__",
+     "pyomo/common/log.py:_StreamRedirector.__enter__",
+     "pyomo/common/log.py:_StreamRedirector.__exit__",
+     "pyomo/common/tee.py:TeeStream.__enter__",
+     "pyomo/common/tee.py:TeeStream.__exit__",
+     "pyomo/common/tee.py:TeeStream.__init__",
+     "pyomo/common/tee.py:TeeStream.close",
+     "pyomo/common/tee.py:_StreamHandle.close",
+     "pyomo/common/tee.py:capture_output.__enter__",
+     "pyomo/common/tee.py:capture_output.__exit__",
+     "pyomo/common/tee.py:capture_output._exit_context_stack"
+    ]
+   },
+   "text_sha256": "22ef82031150cdc9f4ef58e240f9a92bfb4642e49f30a40977cb89d3ec108702"
+  },
+  {
+   "set": "live",
+   "instance_id": "jarun__buku-829",
+   "repo": "jarun/buku",
+   "base_commit": "6af253a9b9f59e82d56ac2e40c157f58010f269e",
+   "created_at": "2025-04-13 02:58:40",
+   "truth": {
+    "files": [
+     "bukuserver/views.py"
+    ],
+    "entities": [
+     "bukuserver/views.py:BookmarkModelView._list_entry"
+    ]
+   },
+   "text_sha256": "335e2034b6cb9d9b276953b5525eb321f40cb95f7c018c411ad64f151bb6c18f"
+  }
+ ]
+}
